@@ -1,13 +1,13 @@
 name: Trigger action on CRON
 
 on:
-    schedule:
+  schedule:
     # * is a special character in YAML, so quote this string
     - cron: "*/30 * * * *"
 
 jobs:
-    test-schedule:
+  test-schedule:
     runs-on: ubuntu-latest
     steps:
-     - name: run every half an hour
-       run: echo "Running every 30 minutes"
+      - name: run every half an hour
+        run: echo "Running every 30 minutes"
